@@ -18,5 +18,10 @@
     "奥地利经典主菜": 5,
     "奥地利招牌甜点": 4,
     "奥地利小食与饮品": 3
-  }
+  },
+  "version": "1.1.0",
+  "sebastian_comment_count": 32,
+  "character_description_line_removed": true,
+  "custom_background_asset": "assets/restaurant-atmosphere.svg",
+  "draw_history_saved": false
 }

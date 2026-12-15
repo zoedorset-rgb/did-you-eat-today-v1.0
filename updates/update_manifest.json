@@ -1,7 +1,15 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "app": "Did You Eat Today?",
   "update_policy": "增量更新；新增角色不覆盖已有角色数据",
   "draw_history": "disabled",
-  "comment_data": "待用户审核后导入"
+  "comment_data": "待用户审核后导入",
+  "release_name": "Visual refresh and Sebastian food remarks",
+  "changes": [
+    "Removed the character description line beneath Sebastian's name.",
+    "Added 32 bilingual Sebastian remarks across all 16 existing food categories.",
+    "Remarks are selected by the drawn food's category and are not stored.",
+    "Added a custom illustrated restaurant-atmosphere SVG background and refined responsive styling.",
+    "Preserved the existing food catalog, category structure, meal selection, Krueger-pick button, and redraw behavior."
+  ]
 }
