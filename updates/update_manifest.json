@@ -1,15 +1,16 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "app": "Did You Eat Today?",
   "update_policy": "增量更新；新增角色不覆盖已有角色数据",
   "draw_history": "disabled",
   "comment_data": "待用户审核后导入",
-  "release_name": "Visual refresh and Sebastian food remarks",
+  "release_name": "A Emerald Gold Hall × Burgundy Wine Cellar UI refresh",
   "changes": [
-    "Removed the character description line beneath Sebastian's name.",
-    "Added 32 bilingual Sebastian remarks across all 16 existing food categories.",
-    "Remarks are selected by the drawn food's category and are not stored.",
-    "Added a custom illustrated restaurant-atmosphere SVG background and refined responsive styling.",
-    "Preserved the existing food catalog, category structure, meal selection, Krueger-pick button, and redraw behavior."
+    "Rebuilt the page layout in the selected A direction: emerald-green luxury dining room fused with burgundy wine-cellar accents and antique gold.",
+    "Added a custom illustrated restaurant atmosphere background, decorative crest, refined panels, and premium food-selection controls.",
+    "Moved Krueger's category-specific bilingual comment into a dedicated side panel on desktop and a responsive section on mobile.",
+    "Kept all existing functional element IDs so the current random draw, category selection, Krueger-pick, and redraw engine remain connected.",
+    "Preserved all 764 food entries, all 16 categories, all 32 Sebastian bilingual remarks, and the no-history behavior.",
+    "No character portrait was fabricated; the character identity area remains typography and emblem only."
   ]
 }

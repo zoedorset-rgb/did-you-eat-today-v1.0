@@ -1,27 +1,24 @@
 {
-  "food_count": 764,
-  "category_count": 16,
-  "category_counts": {
-    "中式早餐": 64,
-    "早餐类（全球性）": 44,
-    "中式主食": 76,
-    "主食类（全球性）": 70,
-    "中式荤菜": 93,
-    "中式素菜": 50,
-    "中式汤品": 35,
-    "中式冷盘": 41,
-    "中式宵夜": 92,
-    "沙拉类（全球性）": 40,
-    "配菜（全球性）": 50,
-    "中式甜点": 19,
-    "甜点（全球性）": 78,
-    "奥地利经典主菜": 5,
-    "奥地利招牌甜点": 4,
-    "奥地利小食与饮品": 3
+  "app": "Did You Eat Today?",
+  "release": "V1.2.0",
+  "theme": "A — Emerald Gold Hall × Burgundy Wine Cellar",
+  "source_base": "V1.1 uploaded source package",
+  "preserved": {
+    "foods": 764,
+    "categories": 16,
+    "sebastian_bilingual_comments": 32,
+    "draw_history": false
   },
-  "version": "1.1.0",
-  "sebastian_comment_count": 32,
-  "character_description_line_removed": true,
-  "custom_background_asset": "assets/restaurant-atmosphere.svg",
-  "draw_history_saved": false
+  "changed_files": [
+    "index.html",
+    "css/main.css",
+    "assets/restaurant-atmosphere.svg",
+    "README.md",
+    "updates/update_manifest.json",
+    "BUILD_REPORT.json"
+  ],
+  "notes": [
+    "No portrait image was fabricated.",
+    "Existing JavaScript IDs and data paths are preserved."
+  ]
 }
