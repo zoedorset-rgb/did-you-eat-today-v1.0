@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "app": "Did You Eat Today?",
   "update_policy": "增量更新；新增角色不覆盖已有角色数据",
   "draw_history": "disabled",
@@ -12,5 +12,6 @@
     "Kept all existing functional element IDs so the current random draw, category selection, Krueger-pick, and redraw engine remain connected.",
     "Preserved all 764 food entries, all 16 categories, all 32 Sebastian bilingual remarks, and the no-history behavior.",
     "No character portrait was fabricated; the character identity area remains typography and emblem only."
-  ]
+  ],
+  "release_notes": "新增手机端三步页面导航；桌面端保留完整布局；保留食物目录与角色评论数据。"
 }

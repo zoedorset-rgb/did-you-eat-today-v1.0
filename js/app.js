@@ -1,5 +1,5 @@
 const DATA_URL='data/food_catalog.json';
-let data=null, comments=null, selectedMeal=null, selectedCategory=null, lastFood=null, currentCharacter='sebastian';
+let data=null, comments=null, selectedMeal=null, selectedCategory=null, lastFood=null, currentCharacter='sebastian';\nlet mobileStep=1;\nconst mobileQuery=window.matchMedia('(max-width: 680px)');
 const $=id=>document.getElementById(id);
 
 async function init(){
@@ -17,7 +17,9 @@ function renderMeals(){
  $('mealButtons').innerHTML=data.meals.map(m=>`<button class="choice ${selectedMeal===m.id?'active':''}" data-meal="${m.id}">${m.name}</button>`).join('');
  document.querySelectorAll('[data-meal]').forEach(b=>b.onclick=()=>{
   selectedMeal=b.dataset.meal;selectedCategory=null;lastFood=null;
+  $('categoryContinue').disabled=true;
   renderMeals();renderCategories();resetResult();
+  if(mobileQuery.matches) goMobileStep(2);
  });
 }
 function availableCategories(){
@@ -31,6 +33,7 @@ function renderCategories(){
  document.querySelectorAll('[data-cat]').forEach(b=>b.onclick=()=>{
   selectedCategory=b.dataset.cat;lastFood=null;renderCategories();
   $('drawButton').disabled=false;$('redrawButton').disabled=true;$('kruegerPick').disabled=false;
+  $('categoryContinue').disabled=false;
   $('resultCategory').textContent='已选类别：'+data.categories.find(c=>c.id===selectedCategory).name;
  });
  $('kruegerPick').disabled=!cats.length;
@@ -59,10 +62,37 @@ $('kruegerPick').onclick=()=>{
  const cats=availableCategories().filter(c=>pool(c.id).length);
  if(!cats.length)return;
  const cat=cats[Math.floor(Math.random()*cats.length)];
- selectedCategory=cat.id;renderCategories();draw(cat.id);
+ selectedCategory=cat.id;renderCategories();
+ if(mobileQuery.matches) goMobileStep(3);
+ draw(cat.id);
 };
 $('drawButton').onclick=()=>{if(selectedCategory)draw(selectedCategory);};
 $('redrawButton').onclick=()=>{if(selectedCategory)draw(selectedCategory);};
+
+function goMobileStep(step){
+ mobileStep=Math.max(1,Math.min(3,step));
+ document.body.dataset.mobileStep=String(mobileStep);
+ const names={1:'选择用餐时间',2:'选择食物类别',3:'查看抽取结果'};
+ const label=$('mobileStepLabel'), name=$('mobileStepName'), bar=$('mobileProgressBar');
+ if(label)label.textContent=`第 ${mobileStep} 步 / 3`;
+ if(name)name.textContent=names[mobileStep];
+ if(bar)bar.style.width=`${mobileStep/3*100}%`;
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+function syncMobileStep(){
+ if(mobileQuery.matches) goMobileStep(mobileStep);
+ else {delete document.body.dataset.mobileStep;}
+}
+$('categoryContinue').onclick=()=>{
+ if(!selectedCategory)return;
+ goMobileStep(3);
+ draw(selectedCategory);
+};
+$('backToMeal').onclick=()=>goMobileStep(1);
+$('backToCategory').onclick=()=>goMobileStep(2);
+$('changeMeal').onclick=()=>goMobileStep(1);
+mobileQuery.addEventListener?.('change',syncMobileStep);
+
 function resetResult(){
  $('foodResult').textContent='等待抽取';$('resultCategory').textContent='选择餐次与类别后开始';
  $('drawButton').disabled=true;$('redrawButton').disabled=true;
