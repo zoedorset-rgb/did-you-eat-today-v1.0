@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "app": "Did You Eat Today?",
+  "update_policy": "增量更新；新增角色不覆盖已有角色数据",
+  "draw_history": "disabled",
+  "comment_data": "待用户审核后导入"
+}

@@ -1,0 +1,12 @@
+{
+  "character_id": "sebastian",
+  "status": "待用户提供并审核",
+  "comment_types": [
+    "实用评价",
+    "冷幽默",
+    "饮食建议",
+    "调侃",
+    "偶尔关心"
+  ],
+  "comments": []
+}

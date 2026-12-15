@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#17221d"><title>Did You Eat Today? | Krueger's Food Corner</title><link rel="stylesheet" href="css/main.css"></head>
+<body><main class="shell">
+<header class="top"><div class="brand-mark">K</div><div><p class="eyebrow">KRUEGER'S FOOD CORNER</p><h1>Did You Eat Today?</h1><p class="sub">今天吃了吗？</p></div><span class="version">V1.0</span></header>
+<section class="character"><div class="avatar">K</div><div><p class="eyebrow">CURRENT CHARACTER</p><h2 id="characterName">Sebastian Josef Krueger</h2><p id="characterNote">奥地利 · 今日菜单由你决定，抽选结果交给运气。</p></div></section>
+<section class="panel"><div class="section-head"><span class="step">01</span><div><h2>选择用餐时间</h2><p>先选现在要吃哪一餐</p></div></div><div id="mealButtons" class="meal-grid"></div></section>
+<section class="panel"><div class="section-head"><span class="step">02</span><div><h2>选择食物类别</h2><p>也可以把选择权交给 Krueger</p></div></div><div id="categoryButtons" class="category-grid"><p class="muted">请先选择用餐时间。</p></div><button id="kruegerPick" class="ghost wide" disabled>让 Krueger 挑选吧</button></section>
+<section class="panel draw-panel"><div class="section-head"><span class="step">03</span><div><h2>随机抽取</h2><p>每次抽取独立进行，不保存历史</p></div></div><div class="slot" aria-live="polite"><span class="slot-label">TODAY'S PICK</span><div id="foodResult" class="food-result">等待抽取</div><div id="resultCategory" class="result-category">选择餐次与类别后开始</div></div><button id="drawButton" class="primary wide" disabled>开始随机抽取</button><button id="redrawButton" class="ghost wide" disabled>再抽一次</button><div id="commentBox" class="comment-box"><span class="comment-label">KRUEGER'S REMARK</span><p id="commentText">角色评论将在你提供并审核台词后加入。</p></div></section>
+<footer>INDEPENDENT MINI GAME · NO CHAT MEMORY · NO DRAW HISTORY</footer>
+</main><script src="js/app.js"></script></body></html>
